@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LARGA NA</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #15447c, #825287);
+            font-family: Arial, sans-serif;
+        }
+        
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        h1 {
+            color: #ff1493;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        p {
+            color: #333;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+        
+        button {
+            padding: 12px 30px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        #yesBtn {
+            background-color: #ff1493;
+            color: white;
+            padding: 12px 40px;
+        }
+        
+        #yesBtn:hover {
+            background-color: #ff69b4;
+            transform: scale(1.1);
+        }
+        
+        #noBtn {
+            background-color: #ccc;
+            color: #666;
+            padding: 12px 40px;
+        }
+        
+        #noBtn:hover {
+            transform: translate(50px, -50px);
+        }
+    </style>
+</head>
+<body>
+    <a href="/Users/KD3Ra/OneDrive/Desktop/my%20web/index.html">paki open please </a>
+
+    <div class="container">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='80' height='80'%3E%3Ctext x='50' y='50' font-size='60' text-anchor='middle' dominant-baseline='middle'%3E💕%3C/text%3E%3C/svg%3E" alt="hearts">
+        <h1>💝tuloy nyo na yung gala next week💝</h1>
+        <p>parang awa nyo na</p>
+        <div class="button-group">
+            <button id="yesBtn">Yes!</button>
+            <button id="noBtn">No</button>
+        </div>
+    </div>
+
+    <script>
+        const noBtn = document.getElementById('noBtn');
+        
+        noBtn.addEventListener('mouseover', () => {
+            noBtn.style.position = 'absolute';
+            noBtn.style.left = Math.random() * window.innerWidth + 'px';
+            noBtn.style.top = Math.random() * window.innerHeight + 'px';
+        });
+        
+        document.getElementById('yesBtn').addEventListener('click', () => {
+            alert('dapat lang yah!');
+        });
+    </script>
+</body>
+</html>
